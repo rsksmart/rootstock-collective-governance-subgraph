@@ -2,7 +2,7 @@
   "network": "rootstock-testnet",
   "governor": {
     "address": "0x25b7eb94f76cC682A402DA980e6599478a596379",
-    "startBlock": "7288081"
+    "startBlock": "7288080"
   },
   "strif": {
     "address": "0xc4b091d97ad25cea5922f09fe80711b7acbbb16f",
